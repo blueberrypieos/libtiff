@@ -1,0 +1,462 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: LibTIFF
+Upstream-Contact: https://gitlab.com/libtiff/libtiff/-/issues
+Source: https://download.osgeo.org/libtiff/tiff-4.7.2.tar.xz
+Files-Excluded: *
+Files-Included:
+ CMakeLists.txt
+ LICENSE.md
+ RELEASE-DATE
+ VERSION
+ build/CMakeLists.txt
+ cmake/AutotoolsCompat.cmake
+ cmake/AutotoolsVersion.cmake
+ cmake/CXXLibrary.cmake
+ cmake/CompilerChecks.cmake
+ cmake/DeflateCodec.cmake
+ cmake/FindCMath.cmake
+ cmake/FindDeflate.cmake
+ cmake/FindJBIG.cmake
+ cmake/FindLERC.cmake
+ cmake/FindWebP.cmake
+ cmake/FindZSTD.cmake
+ cmake/Findliblzma.cmake
+ cmake/IncludeChecks.cmake
+ cmake/InternalCodecs.cmake
+ cmake/JBIGCodec.cmake
+ cmake/JPEGCodec.cmake
+ cmake/LERCCodec.cmake
+ cmake/LZMACodec.cmake
+ cmake/LargeFileSupport.cmake
+ cmake/LibraryFeatures.cmake
+ cmake/LinkerChecks.cmake
+ cmake/OpenGLChecks.cmake
+ cmake/PixarLogCodec.cmake
+ cmake/PkgConfig.cmake
+ cmake/ProcessorChecks.cmake
+ cmake/Release.cmake
+ cmake/SymbolChecks.cmake
+ cmake/TypeSizeChecks.cmake
+ cmake/WebPCodec.cmake
+ cmake/WindowsSupport.cmake
+ cmake/ZSTDCodec.cmake
+ cmake/tiff-config.cmake.in
+ configure.ac
+ libtiff/CMakeLists.txt
+ libtiff/libtiff.def
+ libtiff/t4.h
+ libtiff/tif_aux.c
+ libtiff/tif_close.c
+ libtiff/tif_codec.c
+ libtiff/tif_color.c
+ libtiff/tif_compress.c
+ libtiff/tif_config.h.cmake.in
+ libtiff/tif_dir.c
+ libtiff/tif_dir.h
+ libtiff/tif_dirinfo.c
+ libtiff/tif_dirread.c
+ libtiff/tif_dirwrite.c
+ libtiff/tif_dumpmode.c
+ libtiff/tif_error.c
+ libtiff/tif_extension.c
+ libtiff/tif_fax3.c
+ libtiff/tif_fax3.h
+ libtiff/tif_fax3sm.c
+ libtiff/tif_flush.c
+ libtiff/tif_getimage.c
+ libtiff/tif_hash_set.c
+ libtiff/tif_hash_set.h
+ libtiff/tif_jbig.c
+ libtiff/tif_jpeg.c
+ libtiff/tif_jpeg_12.c
+ libtiff/tif_lerc.c
+ libtiff/tif_luv.c
+ libtiff/tif_lzma.c
+ libtiff/tif_lzw.c
+ libtiff/tif_next.c
+ libtiff/tif_ojpeg.c
+ libtiff/tif_open.c
+ libtiff/tif_packbits.c
+ libtiff/tif_pixarlog.c
+ libtiff/tif_predict.c
+ libtiff/tif_predict.h
+ libtiff/tif_print.c
+ libtiff/tif_read.c
+ libtiff/tif_strip.c
+ libtiff/tif_swab.c
+ libtiff/tif_thunder.c
+ libtiff/tif_tile.c
+ libtiff/tif_unix.c
+ libtiff/tif_version.c
+ libtiff/tif_warning.c
+ libtiff/tif_webp.c
+ libtiff/tif_write.c
+ libtiff/tif_zip.c
+ libtiff/tif_zstd.c
+ libtiff/tiff.h
+ libtiff/tiffconf.h.cmake.in
+ libtiff/tiffio.h
+ libtiff/tiffiop.h
+ libtiff/tiffvers.h
+ libtiff/tiffvers.h.cmake.in
+ libtiff/uvcode.h
+ libtiff-4.pc.in
+ port/CMakeLists.txt
+ port/libport_config.h.cmake.in
+
+Files: debian/*
+Copyright: 2026 The Blueberry Pie OS Authors
+License: BSD-2-Clause
+
+Files: CMakeLists.txt
+ cmake/AutotoolsCompat.cmake
+ cmake/AutotoolsVersion.cmake
+ cmake/CXXLibrary.cmake
+ cmake/CompilerChecks.cmake
+ cmake/DeflateCodec.cmake
+ cmake/IncludeChecks.cmake
+ cmake/InternalCodecs.cmake
+ cmake/JBIGCodec.cmake
+ cmake/JPEGCodec.cmake
+ cmake/LZMACodec.cmake
+ cmake/LargeFileSupport.cmake
+ cmake/LibraryFeatures.cmake
+ cmake/LinkerChecks.cmake
+ cmake/OpenGLChecks.cmake
+ cmake/PixarLogCodec.cmake
+ cmake/PkgConfig.cmake
+ cmake/ProcessorChecks.cmake
+ cmake/SymbolChecks.cmake
+ cmake/TypeSizeChecks.cmake
+ cmake/WebPCodec.cmake
+ cmake/WindowsSupport.cmake
+ cmake/ZSTDCodec.cmake
+Copyright: 2021 Roger Leigh <rleigh@codelibre.net>
+ 2015 Open Microscopy Environment
+ University of Dundee
+License: libtiff
+
+Files: LICENSE.md
+Copyright: 1988-1997 Sam Leffler
+ 1991-1997 Silicon Graphics, Inc.
+ 1985-1986 The Regents of the University of California
+License: libtiff and BSD-4.3TAHOE
+
+Files: RELEASE-DATE
+ VERSION
+ cmake/tiff-config.cmake.in
+ debian/build/obj/libtiff-4.pc
+ debian/build/obj/libtiff/tiff-config.cmake
+ debian/build/obj/libtiff/tiffconf.h
+ libtiff-4.pc.in
+ libtiff/libtiff.def
+ libtiff/tif_config.h.cmake.in
+ libtiff/tif_fax3sm.c
+ libtiff/tif_jpeg_12.c
+ libtiff/tiffconf.h.cmake.in
+ libtiff/uvcode.h
+ port/libport_config.h.cmake.in
+Copyright: 1988-1997 Sam Leffler
+ 1991-1997 Silicon Graphics, Inc.
+License: libtiff
+
+Files: build/CMakeLists.txt
+ debian/build/obj/libtiff/CMakeFiles/Export/cc2b3a547891f5fbeec431910dcae38b/tiff-targets-minsizerel.cmake
+ debian/build/obj/libtiff/CMakeFiles/Export/cc2b3a547891f5fbeec431910dcae38b/tiff-targets.cmake
+ debian/build/obj/libtiff/tiff-config-version.cmake
+ libtiff/CMakeLists.txt
+ port/CMakeLists.txt
+Copyright: 2015 Open Microscopy Environment
+ University of Dundee
+License: libtiff
+
+Files: cmake/FindCMath.cmake
+ cmake/FindDeflate.cmake
+ cmake/FindJBIG.cmake
+ cmake/FindLERC.cmake
+ cmake/FindWebP.cmake
+ cmake/FindZSTD.cmake
+ cmake/Findliblzma.cmake
+Copyright: Kitware, Inc. and Contributors
+License: BSD-3-Clause
+
+Files: cmake/LERCCodec.cmake
+Copyright: 2021 Antonio Valentino <antonio.valentino@tiscali.it>
+License: libtiff
+
+Files: cmake/Release.cmake
+Copyright: 2021 Roger Leigh <rleigh@codelibre.net>
+License: libtiff
+
+Files: configure.ac
+Copyright: 2004 Andrey Kiselev <dron@ak4719.spb.edu>
+License: libtiff
+
+Files: debian/build/obj/libtiff/tiffvers.h
+ libtiff/tiffvers.h
+ libtiff/tiffvers.h.cmake.in
+Copyright: 1988-1996 Sam Leffler
+ 1991-1996 Silicon Graphics, Inc.
+License: libtiff
+
+Files: libtiff/t4.h
+ libtiff/tif_close.c
+ libtiff/tif_codec.c
+ libtiff/tif_color.c
+ libtiff/tif_compress.c
+ libtiff/tif_dir.c
+ libtiff/tif_dir.h
+ libtiff/tif_dirinfo.c
+ libtiff/tif_dirread.c
+ libtiff/tif_dirwrite.c
+ libtiff/tif_dumpmode.c
+ libtiff/tif_error.c
+ libtiff/tif_extension.c
+ libtiff/tif_flush.c
+ libtiff/tif_jbig.c
+ libtiff/tif_next.c
+ libtiff/tif_open.c
+ libtiff/tif_packbits.c
+ libtiff/tif_predict.c
+ libtiff/tif_print.c
+ libtiff/tif_read.c
+ libtiff/tif_swab.c
+ libtiff/tif_thunder.c
+ libtiff/tif_unix.c
+ libtiff/tif_warning.c
+ libtiff/tif_write.c
+ libtiff/tiff.h
+ libtiff/tiffio.h
+ libtiff/tiffiop.h
+Copyright: 1991-1997 Silicon Graphics, Inc.
+ 1988-1997 Sam Leffler
+License: libtiff
+
+Files: libtiff/tif_aux.c
+ libtiff/tif_getimage.c
+ libtiff/tif_strip.c
+ libtiff/tif_tile.c
+Copyright: 1991-1997 Silicon Graphics, Inc.
+ 1991-1997 Sam Leffler
+License: libtiff
+
+Files: libtiff/tif_fax3.c
+ libtiff/tif_fax3.h
+Copyright: 1990-1997 Sam Leffler
+ 1991-1997 Silicon Graphics, Inc.
+ 1990, 1995 Frank D. Cringle
+License: libtiff
+
+Files: libtiff/tif_hash_set.c
+ libtiff/tif_hash_set.h
+Copyright: 2008-2009 Even Rouault <even dot rouault at spatialys.com>
+License: MIT
+
+Files: libtiff/tif_jpeg.c
+Copyright: 1994-1997 Silicon Graphics, Inc.
+ 1994-1997 Sam Leffler
+License: libtiff
+
+Files: libtiff/tif_lerc.c
+Copyright: 2018 Even Rouault
+License: libtiff
+
+Files: libtiff/tif_luv.c
+Copyright: 1997 Silicon Graphics, Inc.
+ 1997 Greg Ward Larson
+License: LicenseRef-libtiff-LogLuv
+
+Files: libtiff/tif_lzma.c
+Copyright: 2010 Andrey Kiselev <dron@ak4719.spb.edu>
+License: libtiff
+
+Files: libtiff/tif_lzw.c
+Copyright: 1988-1997 Sam Leffler
+ 1991-1997 Silicon Graphics, Inc.
+ 2022 Even Rouault
+ 1985-1986 The Regents of the University of California
+License: libtiff and BSD-4.3TAHOE
+
+Files: libtiff/tif_ojpeg.c
+Copyright: Joris Van Damme <info@awaresystems.be>
+ AWare Systems <http://www.awaresystems.be/>
+License: libtiff and LicenseRef-libtiff-OJPEG
+
+Files: libtiff/tif_pixarlog.c
+Copyright: 1996-1997 Sam Leffler
+ 1996 Pixar
+License: LicenseRef-libtiff-Pixar
+
+Files: libtiff/tif_predict.h
+ libtiff/tif_zip.c
+Copyright: 1995-1997 Silicon Graphics, Inc.
+ 1995-1997 Sam Leffler
+License: libtiff
+
+Files: libtiff/tif_version.c
+Copyright: 1992-1997 Silicon Graphics, Inc.
+ 1992-1997 Sam Leffler
+License: libtiff
+
+Files: libtiff/tif_webp.c
+Copyright: 2018 Mapbox
+License: libtiff
+
+Files: libtiff/tif_zstd.c
+Copyright: 2017 Planet Labs
+License: libtiff
+
+License: BSD-2-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are
+ met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+ notice, this list of conditions and the following disclaimer in the
+ documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+ IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+ TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+ PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+ TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: libtiff
+ Permission to use, copy, modify, distribute, and sell this software and
+ its documentation for any purpose is hereby granted without fee, provided
+ that (i) the above copyright notices and this permission notice appear in
+ all copies of the software and related documentation, and (ii) the names of
+ Sam Leffler and Silicon Graphics may not be used in any advertising or
+ publicity relating to the software without the specific, prior written
+ permission of Sam Leffler and Silicon Graphics.
+ .
+ THE SOFTWARE IS PROVIDED "AS-IS" AND WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS, IMPLIED OR OTHERWISE, INCLUDING WITHOUT LIMITATION, ANY
+ WARRANTY OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+ .
+ IN NO EVENT SHALL SAM LEFFLER OR SILICON GRAPHICS BE LIABLE FOR
+ ANY SPECIAL, INCIDENTAL, INDIRECT OR CONSEQUENTIAL DAMAGES OF ANY KIND,
+ OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+ WHETHER OR NOT ADVISED OF THE POSSIBILITY OF DAMAGE, AND ON ANY THEORY OF
+ LIABILITY, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE
+ OF THIS SOFTWARE.
+
+License: BSD-4.3TAHOE
+ Redistribution and use in source and binary forms are permitted
+ provided that the above copyright notice and this paragraph are
+ duplicated in all such forms and that any documentation,
+ advertising materials, and other materials related to such
+ distribution and use acknowledge that the software was developed
+ by the University of California, Berkeley.  The name of the
+ University may not be used to endorse or promote products derived
+ from this software without specific prior written permission.
+ THIS SOFTWARE IS PROVIDED ``AS IS'' AND WITHOUT ANY EXPRESS OR
+ IMPLIED WARRANTIES, INCLUDING, WITHOUT LIMITATION, THE IMPLIED
+ WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of this software and associated documentation files (the "Software"),
+ to deal in the Software without restriction, including without limitation
+ the rights to use, copy, modify, merge, publish, distribute, sublicense,
+ and/or sell copies of the Software, and to permit persons to whom the
+ Software is furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included
+ in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL
+ THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+ DEALINGS IN THE SOFTWARE.
+
+License: LicenseRef-libtiff-LogLuv
+ Permission to use, copy, modify, distribute, and sell this software and
+ its documentation for any purpose is hereby granted without fee, provided
+ that (i) the above copyright notices and this permission notice appear in
+ all copies of the software and related documentation, and (ii) the names of
+ Sam Leffler, Greg Larson and Silicon Graphics may not be used in any
+ advertising or publicity relating to the software without the specific,
+ prior written permission of Sam Leffler, Greg Larson and Silicon Graphics.
+ .
+ THE SOFTWARE IS PROVIDED "AS-IS" AND WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS, IMPLIED OR OTHERWISE, INCLUDING WITHOUT LIMITATION, ANY
+ WARRANTY OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+ .
+ IN NO EVENT SHALL SAM LEFFLER, GREG LARSON OR SILICON GRAPHICS BE LIABLE
+ FOR ANY SPECIAL, INCIDENTAL, INDIRECT OR CONSEQUENTIAL DAMAGES OF ANY KIND,
+ OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+ WHETHER OR NOT ADVISED OF THE POSSIBILITY OF DAMAGE, AND ON ANY THEORY OF
+ LIABILITY, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE
+ OF THIS SOFTWARE.
+
+License: LicenseRef-libtiff-Pixar
+ Permission to use, copy, modify, distribute, and sell this software and
+ its documentation for any purpose is hereby granted without fee, provided
+ that (i) the above copyright notices and this permission notice appear in
+ all copies of the software and related documentation, and (ii) the names of
+ Pixar, Sam Leffler and Silicon Graphics may not be used in any advertising or
+ publicity relating to the software without the specific, prior written
+ permission of Pixar, Sam Leffler and Silicon Graphics.
+ .
+ THE SOFTWARE IS PROVIDED "AS-IS" AND WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS, IMPLIED OR OTHERWISE, INCLUDING WITHOUT LIMITATION, ANY
+ WARRANTY OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+ .
+ IN NO EVENT SHALL PIXAR, SAM LEFFLER OR SILICON GRAPHICS BE LIABLE FOR
+ ANY SPECIAL, INCIDENTAL, INDIRECT OR CONSEQUENTIAL DAMAGES OF ANY KIND,
+ OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+ WHETHER OR NOT ADVISED OF THE POSSIBILITY OF DAMAGE, AND ON ANY THEORY OF
+ LIABILITY, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE
+ OF THIS SOFTWARE.
+
+License: LicenseRef-libtiff-OJPEG
+ The licence agreement for this file is the same as the rest of the LibTiff
+ library.
+ .
+ IN NO EVENT SHALL JORIS VAN DAMME OR AWARE SYSTEMS BE LIABLE FOR
+ ANY SPECIAL, INCIDENTAL, INDIRECT OR CONSEQUENTIAL DAMAGES OF ANY KIND,
+ OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+ WHETHER OR NOT ADVISED OF THE POSSIBILITY OF DAMAGE, AND ON ANY THEORY OF
+ LIABILITY, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE
+ OF THIS SOFTWARE.
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are
+ met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+ notice, this list of conditions and the following disclaimer in the
+ documentation and/or other materials provided with the distribution.
+ .
+ 3. Neither the name of the copyright holder nor the names of its
+ contributors may be used to endorse or promote products derived from
+ this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+ IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+ TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+ PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+ TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

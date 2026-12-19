@@ -1,0 +1,7 @@
+debian/build/obj/libtiff-4.pc
+debian/build/obj/libtiff/CMakeFiles/Export/cc2b3a547891f5fbeec431910dcae38b/tiff-targets-minsizerel.cmake
+debian/build/obj/libtiff/CMakeFiles/Export/cc2b3a547891f5fbeec431910dcae38b/tiff-targets.cmake
+debian/build/obj/libtiff/tiff-config-version.cmake
+debian/build/obj/libtiff/tiff-config.cmake
+debian/build/obj/libtiff/tiffconf.h
+debian/build/obj/libtiff/tiffvers.h

@@ -1,0 +1,4 @@
+usr/include/*
+usr/lib/libtiff.dylib
+usr/lib/pkgconfig/*
+usr/lib/cmake
